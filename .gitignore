@@ -1,0 +1,10 @@
+node_modules/
+dist/
+preview.html
+*.local
+.DS_Store
+playwright-report/
+test-results/
+.ssr-build/
+
+standalone.html

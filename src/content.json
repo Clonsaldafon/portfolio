@@ -1,0 +1,312 @@
+{
+  "profile": {
+    "name": "Антон Безмельницин",
+    "firstName": "Антон",
+    "lastName": "Безмельницин",
+    "initials": "АБ",
+    "role": "AI-native Software Developer",
+    "city": "Челябинск",
+    "age": 22,
+    "lead": "Проектирую цифровые продукты, поручаю реализацию ИИ-агентам и сам проверяю результат.",
+    "intro": "Начинал с веба и мобильных приложений. На первом курсе стал писать код с помощью ИИ, а в апреле 2026 года полностью перешёл на агентную разработку.",
+    "focus": "Теперь код пишут агенты. Я выясняю, что нужно людям, выбираю архитектуру, ставлю задачи и решаю, когда продукт готов к проверке с пользователями."
+  },
+  "seo": {
+    "title": "Антон Безмельницин | AI-native Software Developer",
+    "description": "Антон Безмельницин. Проектирую продукты, управляю разработкой с ИИ-агентами и исследую локальные языковые модели. Проекты, подход и контакты.",
+    "siteUrl": "https://clonsaldafon.github.io/portfolio/",
+    "image": "assets/og-cover.png"
+  },
+  "projects": [
+    {
+      "id": "conductor",
+      "name": "CONDUCTOR",
+      "category": "Оркестрация агентов",
+      "status": "Активная разработка",
+      "kind": "development",
+      "summary": "Экспериментальная система оркестрации ИИ-агентов для автономной разработки ПО.",
+      "detail": "Работающий оркестратор распределяет задачи между облачными и локальными моделями, отслеживает выполнение, проверяет результат и восстанавливает работу после сбоев. Испытываю его на реальных и смоделированных задачах.",
+      "stack": [
+        "Python",
+        "OpenCode",
+        "Codex",
+        "Strata",
+        "Local LLM"
+      ],
+      "links": [],
+      "media": [],
+      "illustration": "conductor"
+    },
+    {
+      "id": "mechanica",
+      "name": "MECHANICA",
+      "category": "Инженерная визуализация",
+      "status": "Работающий прототип",
+      "kind": "prototype",
+      "summary": "Интерактивный трёхмерный инженерный атлас автомобиля.",
+      "detail": "Позволяет исследовать устройство автомобиля, разбирать его на компоненты и наблюдать за работой двигателя.",
+      "stack": [],
+      "links": [],
+      "media": [
+        {
+          "type": "video",
+          "src": "media/mechanica/demo.mp4",
+          "poster": "media/mechanica/poster.webp",
+          "width": 1920,
+          "height": 990,
+          "alt": "Демонстрация трёхмерного атласа автомобиля",
+          "caption": "Разборка автомобиля и работа двигателя"
+        }
+      ],
+      "illustration": "mechanica"
+    },
+    {
+      "id": "crystal-eyes",
+      "name": "Crystal Eyes",
+      "category": "Доступность",
+      "status": "Командный MVP",
+      "kind": "prototype",
+      "summary": "Мобильное приложение для людей с нарушениями зрения объединяет видеосвязь с волонтёрами и технологии ИИ.",
+      "detail": "В команде я отвечал за мобильную разработку и интеграцию с сервером.",
+      "stack": [
+        "Kotlin Multiplatform",
+        "Jetpack Compose",
+        "SignalR"
+      ],
+      "links": [],
+      "media": [
+        {
+          "type": "video",
+          "src": "media/crystal-eyes/demo.mp4",
+          "poster": "media/crystal-eyes/poster.webp",
+          "width": 1920,
+          "height": 932,
+          "alt": "Демонстрация кабинета волонтёра Crystal Eyes",
+          "caption": "Расписание волонтёра и приём видеозвонка"
+        }
+      ],
+      "illustration": "crystal-eyes"
+    },
+    {
+      "id": "korzinasha",
+      "name": "Корзинаша",
+      "category": "Дипломный стартап",
+      "status": "Активная разработка",
+      "kind": "development",
+      "summary": "Дипломный стартап-проект для совместного планирования покупок и учёта расходов.",
+      "detail": "Реализованы серверная архитектура, база данных, вход, группы, списки, позиции покупок, назначение ответственных и механизм защиты от конфликтующих изменений. Использую автоматизированные тесты. Планирую добавить сканирование и распознавание чеков для учёта расходов.",
+      "stack": [
+        "FastAPI",
+        "PostgreSQL",
+        "SQLAlchemy",
+        "Alembic",
+        "Docker",
+        "Kotlin",
+        "Jetpack Compose"
+      ],
+      "links": [],
+      "media": [],
+      "illustration": "korzinasha"
+    },
+    {
+      "id": "llm-benchmarks",
+      "name": "LLM Benchmarks",
+      "category": "Локальные модели",
+      "status": "Исследование",
+      "kind": "research",
+      "summary": "Сравниваю локальные языковые модели на одинаковых задачах агентной разработки.",
+      "detail": "Развернул Qwen и GigaChat. Сравниваю, какие функции заработали, сколько времени ушло на задачу и как часто понадобилась моя помощь. Запускаю и проверяю каждую реализацию.",
+      "stack": [
+        "Strata",
+        "llama.cpp",
+        "OpenCode"
+      ],
+      "links": [],
+      "media": [],
+      "illustration": "llm-benchmarks"
+    },
+    {
+      "id": "synapse",
+      "name": "SYNAPSE",
+      "category": "Геймдизайн",
+      "status": "Проектирование",
+      "kind": "concept",
+      "summary": "Концепция игры с открытым миром, выживанием, строительством и симуляцией развития ИИ.",
+      "detail": "Продумал игровые механики, развитие технологий, промышленную автоматизацию и визуальный стиль.",
+      "stack": [],
+      "links": [],
+      "media": [],
+      "illustration": "synapse"
+    },
+    {
+      "id": "mirror",
+      "name": "MIRROR",
+      "category": "Цифровой двойник",
+      "status": "Проектирование",
+      "kind": "concept",
+      "summary": "Концепция живого цифрового двойника дома с реконструкцией помещений и виртуальными экспериментами.",
+      "detail": "Описал продукт, архитектуру, пространственную модель данных и процесс реконструкции. Реализация ещё не начата.",
+      "stack": [],
+      "links": [],
+      "media": [],
+      "illustration": "mirror"
+    }
+  ],
+  "approach": [
+    {
+      "label": "Анализ",
+      "description": "Выясняю, кому нужен продукт, какую проблему он решает и как понять, что решение помогает."
+    },
+    {
+      "label": "Требования",
+      "description": "Описываю сценарии использования. Для каждого фиксирую ожидаемый результат и критерии приёмки."
+    },
+    {
+      "label": "Архитектура",
+      "description": "Разделяю систему на части, определяю связи между ними и выделяю задачи, которые можно делать параллельно."
+    },
+    {
+      "label": "Реализация",
+      "description": "Передаю агентам задачи, контекст и ограничения. Согласую изменения между частями системы."
+    },
+    {
+      "label": "Проверка",
+      "description": "Запускаю продукт, прохожу пользовательские сценарии и сверяю поведение с требованиями. Проверяю результаты тестов."
+    },
+    {
+      "label": "Развитие",
+      "description": "По итогам проверок и обратной связи выбираю, что исправить и какой сценарий проработать следующим."
+    }
+  ],
+  "hardware": [
+    {
+      "label": "CPU",
+      "value": "AMD Ryzen 7 5700X"
+    },
+    {
+      "label": "GPU",
+      "value": "NVIDIA RTX 4060 / 8 GB"
+    },
+    {
+      "label": "RAM",
+      "value": "64 GB"
+    },
+    {
+      "label": "OS",
+      "value": "Ubuntu Linux"
+    }
+  ],
+  "laboratory": {
+    "primary": "Qwen4-35B-A3B Ultra через Strata",
+    "history": "В экспериментах также разворачивал GigaChat4-37B-A4B через llama.cpp.",
+    "description": "Даю моделям одну и ту же инженерную задачу в отдельных запусках. Проверяю, что получилось, сколько времени заняла работа и на каких шагах пришлось вмешаться."
+  },
+  "skills": [
+    {
+      "label": "ИИ и агенты",
+      "items": [
+        "ChatGPT",
+        "Codex",
+        "OpenCode",
+        "Qwen",
+        "GigaChat",
+        "Prompt Engineering",
+        "Context Engineering",
+        "Multi-Agent Systems"
+      ]
+    },
+    {
+      "label": "Локальный ИИ",
+      "items": [
+        "Strata",
+        "llama.cpp",
+        "GGUF",
+        "CUDA",
+        "OpenAI-compatible API"
+      ]
+    },
+    {
+      "label": "Веб и мобильные приложения",
+      "items": [
+        "React",
+        "TypeScript",
+        "JavaScript",
+        "Vite",
+        "HTML",
+        "CSS",
+        "Kotlin",
+        "Jetpack Compose",
+        "Kotlin Multiplatform"
+      ]
+    },
+    {
+      "label": "Сервер и инфраструктура",
+      "items": [
+        "Python",
+        "FastAPI",
+        "PostgreSQL",
+        "SQLite",
+        "REST API",
+        "WebSocket",
+        "Docker",
+        "Linux",
+        "Git",
+        "GitHub"
+      ]
+    },
+    {
+      "label": "Машинное обучение",
+      "items": [
+        "PyTorch",
+        "Computer Vision",
+        "OCR",
+        "CNN",
+        "Model Optimization",
+        "Model Evaluation"
+      ]
+    },
+    {
+      "label": "Продукт и разработка",
+      "items": [
+        "Product Design",
+        "System Architecture",
+        "Requirements Engineering",
+        "JTBD",
+        "User Story Mapping",
+        "Kanban",
+        "Automated Testing"
+      ]
+    }
+  ],
+  "education": {
+    "university": "Челябинский государственный университет",
+    "institute": "Институт информационных технологий",
+    "major": "Программная инженерия",
+    "year": "4 курс"
+  },
+  "services": [
+    "Проектирование цифровых решений",
+    "Организация агентной разработки",
+    "Прототипирование и развитие продуктов",
+    "Автоматизация и интеграция ИИ",
+    "Проверка качества и эксперименты"
+  ],
+  "contacts": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/Clonsaldafon",
+      "detail": "Clonsaldafon"
+    },
+    {
+      "label": "Telegram",
+      "url": "https://t.me/a_bezm",
+      "detail": "@a_bezm"
+    },
+    {
+      "label": "Почта",
+      "url": "mailto:a.bezmelnitsin.a@yandex.ru",
+      "detail": "a.bezmelnitsin.a@yandex.ru"
+    }
+  ],
+  "resume": null
+}
